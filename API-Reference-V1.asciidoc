@@ -7,7 +7,9 @@ This is used to check if the service is up.
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td>GET</td>
+            <td>
+                <strong>GET</strong>
+            </td>
         </tr>
         <tr>
             <th>URL</th>
@@ -43,7 +45,9 @@ This is used to register a new user.
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td>POST</td>
+            <td>
+                <strong>POST</strong>
+            </td>
         </tr>
         <tr>
             <th>URL</th>
@@ -91,7 +95,9 @@ This is used to login. It returns a `JWT` token which is used when authenticatio
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td>POST</td>
+            <td>
+                <strong>POST</strong>
+            </td>
         </tr>
         <tr>
             <th>URL</th>
@@ -133,7 +139,7 @@ This is used to login. It returns a `JWT` token which is used when authenticatio
 {empty} +
 
 == Validate Token ==
-This is to check if the user is logged in. The user needs to login first to make this request. 
+This is to check if the user is logged in and his/her session is not expired. The token that needs to be validated is sent in Authorization header as `Bearer Token`.
 
 ++++
 
@@ -141,7 +147,9 @@ This is to check if the user is logged in. The user needs to login first to make
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td>POST</td>
+            <td>
+                <strong>GET</strong>
+            </td>
         </tr>
         <tr>
             <th>URL</th>
@@ -149,14 +157,7 @@ This is to check if the user is logged in. The user needs to login first to make
         </tr>
         <tr>
             <th>Request Body</th>
-            <td>
-                <p> </p>
-<pre>
-{
-    "token": "A VALID JWT TOKEN",
-}
-</pre>
-            </td>
+            <td>empty</td>
         </tr>
         <tr>
             <th>Response OK</th>
@@ -184,7 +185,7 @@ This is to check if the user is logged in. The user needs to login first to make
 {empty} +
 
 == Change Password ==
-This is used to change user password. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`. 
+This is used to change user password. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`.
 
 ++++
 
@@ -192,7 +193,9 @@ This is used to change user password. The user needs to login first to make this
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td>PUT</td>
+            <td>
+                <strong>PUT</strong>
+            </td>
         </tr>
         <tr>
             <th>URL</th>
@@ -242,7 +245,9 @@ This is used to get the current role of the user. The user needs to login first 
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td>GET</td>
+            <td>
+                <strong>GET</strong>
+            </td>
         </tr>
         <tr>
             <th>URL</th>
@@ -293,7 +298,9 @@ This is used to change the current role of a user. The user needs to login first
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td>PUT</td>
+            <td>
+                <strong>PUT</strong>
+            </td>
         </tr>
         <tr>
             <th>URL</th>
@@ -347,7 +354,9 @@ This is used to logout, which makes the user's token invalid after request succe
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td>DELETE</td>
+            <td>
+                <strong>DELETE</strong>
+            </td>
         </tr>
         <tr>
             <th>URL</th>
