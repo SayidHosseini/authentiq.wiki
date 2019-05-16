@@ -83,7 +83,7 @@ This is used to register a new user.
 {empty} +
 
 == Login ==
-This is used to login. It returns a `JWT` token which is sent in request body, when authentication is required.
+This is used to login. It returns a `JWT` token which is used when authentication is required.
 
 ++++
 
@@ -133,7 +133,7 @@ This is used to login. It returns a `JWT` token which is sent in request body, w
 {empty} +
 
 == Validate Token ==
-This is to check if the user is logged in. The user needs to login first to make this request.
+This is to check if the user is logged in. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`. 
 
 ++++
 
@@ -141,7 +141,7 @@ This is to check if the user is logged in. The user needs to login first to make
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td>GET</td>
+            <td>POST</td>
         </tr>
         <tr>
             <th>URL</th>
@@ -184,7 +184,7 @@ This is to check if the user is logged in. The user needs to login first to make
 {empty} +
 
 == Change Password ==
-This is used to change user password. The user needs to login first to make this request.
+This is used to change user password. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`. 
 
 ++++
 
@@ -204,7 +204,6 @@ This is used to change user password. The user needs to login first to make this
                 <p> </p>
 <pre>
 {
-    "token": "A VALID JWT TOKEN",
     "password": "CURRENT PASSWORD",
     "newPassword": "A NEW VALID PASSWORD"
 }
@@ -235,7 +234,7 @@ This is used to change user password. The user needs to login first to make this
 {empty} +
 
 == Get Role ==
-This is used to get the current role of a user. The user needs to login first to make this request. Both `admin` and `user` roles can do this.
+This is used to get the current role of the user. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`. `admin`, `user` and `guest` roles can do this.
 
 ++++
 
@@ -251,15 +250,7 @@ This is used to get the current role of a user. The user needs to login first to
         </tr>
         <tr>
             <th>Request Body</th>
-            <td>
-                <p> </p>
-<pre>
-{
-    "token": "A VALID JWT TOKEN",
-    "email": "A VALID AND REGISTERED EMAIL ADDRESS"
-}
-</pre>
-            </td>
+            <td>empty</td>
         </tr>
         <tr>
             <th>Response OK</th>
@@ -268,8 +259,8 @@ This is used to get the current role of a user. The user needs to login first to
                 <p> </p>
 <pre>
 {
-    "email": "THE REQUESTED EMAIL ADDRESS",
-    "role": "admin" / "user"
+    "email": "THE USER'S EMAIL ADDRESS",
+    "role": "admin" / "user" / "guest"
 }
 </pre>
             </td>
@@ -294,7 +285,7 @@ This is used to get the current role of a user. The user needs to login first to
 {empty} +
 
 == Change Role ==
-This is used to change the current role of a user. The user needs to login first to make this request. Only `admin` role users can do this.
+This is used to change the current role of a user. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`. Only `admin` role users can do this.
 
 ++++
 
@@ -314,7 +305,6 @@ This is used to change the current role of a user. The user needs to login first
                 <p> </p>
 <pre>
 {
-    "token": "A VALID JWT TOKEN",
     "email": "A VALID AND REGISTERED EMAIL ADDRESS",
     "role": "admin" / "user"
 }
@@ -349,7 +339,7 @@ This is used to change the current role of a user. The user needs to login first
 {empty} +
 
 == Logout ==
-This is used to logout. The user needs to login first to make this request. The user's token becomes invalid after this.
+This is used to logout, which makes the user's token invalid after request success. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`.
 
 ++++
 
@@ -365,14 +355,7 @@ This is used to logout. The user needs to login first to make this request. The 
         </tr>
         <tr>
             <th>Request Body</th>
-            <td>
-                <p> </p>
-<pre>
-{
-    "token": "A VALID JWT TOKEN",
-}
-</pre>
-            </td>
+            <td>empty</td>
         </tr>
         <tr>
             <th>Response OK</th>
