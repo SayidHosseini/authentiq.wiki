@@ -133,7 +133,7 @@ This is used to login. It returns a `JWT` token which is used when authenticatio
 {empty} +
 
 == Validate Token ==
-This is to check if the user is logged in. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`. 
+This is to check if the user is logged in. The user needs to login first to make this request. 
 
 ++++
 
