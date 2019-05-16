@@ -234,7 +234,7 @@ This is used to change user password. The user needs to login first to make this
 {empty} +
 
 == Get Role ==
-This is used to get the current role of the user. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`. `admin`, `user` and `guest` roles can do this.
+This is used to get the current role of the user. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`. All roles can do this.
 
 ++++
 
@@ -306,7 +306,7 @@ This is used to change the current role of a user. The user needs to login first
 <pre>
 {
     "email": "A VALID AND REGISTERED EMAIL ADDRESS",
-    "role": "admin" / "user"
+    "role": "admin" / "user" / "guest"
 }
 </pre>
             </td>
