@@ -236,8 +236,8 @@ This is used to change user password. The user needs to login first to make this
 
 {empty} +
 
-== Change Password ==
-This is used to change user password. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`.
+== List Users ==
+This is used to get a dynamic list of users' email and role. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`.
 
 ++++
 
