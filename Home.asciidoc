@@ -9,5 +9,4 @@ Welcome to the Authentication Service wiki!
 * https://github.com/SayidHosseini/AuthenticationService/wiki/API-Reference-V1#get-role[Get Role]
 * https://github.com/SayidHosseini/AuthenticationService/wiki/API-Reference-V1#change-role[Change Role]
 * https://github.com/SayidHosseini/AuthenticationService/wiki/API-Reference-V1#logout[Logout]
- 
-
+* https://github.com/SayidHosseini/AuthenticationService/wiki/API-Reference-V1#delete-user[Delete User]
