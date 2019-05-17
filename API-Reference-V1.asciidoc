@@ -386,3 +386,54 @@ This is used to logout, which makes the user's token invalid after request succe
 </table>
 
 ++++
+
+{empty} +
+
+== Delete User ==
+This is used to delete a user completely from the service, which makes the user's credentials invalid after request success. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`.
+
+++++
+
+<table>
+    <tbody>
+        <tr>
+            <th>HTTP Method</th>
+            <td>
+                <strong>DELETE</strong>
+            </td>
+        </tr>
+        <tr>
+            <th>URL</th>
+            <td>/auth/v1/user/delete</td>
+        </tr>
+        <tr>
+            <th>Request Body</th>
+            <td>
+                <p> </p>
+<pre>
+{
+    "password": "USER's PASSWORD",
+}
+</pre>
+            </td>
+        </tr>
+        <tr>
+            <th>Response OK</th>
+            <td>
+                <strong>200</strong> OK
+            </td>
+        </tr>
+        <tr>
+            <th>Response ERROR</th>
+            <td>
+                <strong>400</strong> Invalid Parameters
+                <br />
+                <strong>401</strong> Invalid Token / Not Authorized
+                <br />
+                <strong>403</strong> Invalid / Expired Session
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+++++
