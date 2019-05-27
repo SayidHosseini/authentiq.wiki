@@ -475,6 +475,8 @@ This is used to delete a user completely from the service, which makes the user'
                 <strong>401</strong> Invalid Token / Not Authorized
                 <br />
                 <strong>403</strong> Invalid / Expired Session
+                <br />
+                <strong>405</strong> Method Not Allowed on Primary Admin
             </td>
         </tr>
     </tbody>
