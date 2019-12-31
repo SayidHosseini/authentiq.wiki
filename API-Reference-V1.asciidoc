@@ -69,7 +69,15 @@ This is used to register a new user.
             <th>Response OK</th>
             <td>
                 <strong>201</strong> Created
+                <p> </p>
+<pre>
+{
+    "message": "Registered successfully!",
+    "token": "GENERATED_TOKEN"
+}
+</pre>
             </td>
+ 
         </tr>
         <tr>
             <th>Response ERROR</th>
@@ -119,6 +127,12 @@ This is used to login. It returns a `JWT` token which is used when authenticatio
             <th>Response OK</th>
             <td>
                 <strong>200</strong> OK
+                <p> </p>
+<pre>
+{
+    "token": "GENERATED_TOKEN"
+}
+</pre>
             </td>
         </tr>
         <tr>
