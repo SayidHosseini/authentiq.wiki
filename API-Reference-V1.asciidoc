@@ -309,7 +309,7 @@ This is used to get the current role of the user. The user needs to login first 
 <pre>
 {
     "email": "THE USER'S EMAIL ADDRESS",
-    "role": "admin" / "user" / "guest"
+    "role": "admin" | "user" | "guest"
 }
 </pre>
             </td>
