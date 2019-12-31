@@ -177,6 +177,13 @@ This is to check if the user is logged in and his/her session is not expired. Th
             <th>Response OK</th>
             <td>
                 <strong>200</strong> OK
+                <p> </p>
+<pre>
+{
+    "message": "You are logged in!",
+    "email": "THE USER'S EMAIL ADDRESS"
+}
+</pre>
             </td>
         </tr>
         <tr>
@@ -187,6 +194,8 @@ This is to check if the user is logged in and his/her session is not expired. Th
                 <strong>401</strong> Invalid Token
                 <br />
                 <strong>403</strong> Invalid / Expired Session
+                <br />
+                <strong>404</strong> Email Not Found
                 <br />
                 <strong>429</strong> Too Many Requests
             </td>
