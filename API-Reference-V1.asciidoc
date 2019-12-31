@@ -357,7 +357,7 @@ This is used to change the current role of a user. The user needs to login first
 <pre>
 {
     "email": "A VALID AND REGISTERED EMAIL ADDRESS",
-    "role": "admin" / "user" / "guest"
+    "role": "admin" | "user" | "guest"
 }
 </pre>
             </td>
