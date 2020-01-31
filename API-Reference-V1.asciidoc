@@ -222,7 +222,7 @@ This is used to change user password. The user needs to login first to make this
         </tr>
         <tr>
             <th>URL</th>
-            <td>/authentiq/v1/user/changePassword</td>
+            <td>/authentiq/v1/user/password</td>
         </tr>
         <tr>
             <th>Request Body</th>
