@@ -53,8 +53,8 @@ This is used to register a new user.
                 <p> </p>
 <pre>
 {
-    "email": "A VALID EMAIL ADDRESS",
-    "password": "A VALID PASSWORD"
+    "email": "EMAIL ADDRESS",
+    "password": "PASSWORD"
 }
 </pre>
             </td>
@@ -66,13 +66,13 @@ This is used to register a new user.
                 <p> </p>
 <pre>
 {
-    "message": "Registered successfully!",
+    "message": "Successfully Registered!",
     "user": {
         "userID": "GENERATED_USER_ID",
-        "email": "THE USER'S EMAIL ADDRESS",
+        "email": "EMAIL ADDRESS",
         "role": "user"
     },
-    "token": "GENERATED_TOKEN"
+    "token": "GENERATED TOKEN"
 }
 </pre>
             </td>
@@ -110,8 +110,8 @@ This is used to login. It returns a `JWT` token which is used when authenticatio
                 <p> </p>
 <pre>
 {
-    "email": "A VALID EMAIL ADDRESS",
-    "password": "A VALID PASSWORD"
+    "email": "EMAIL ADDRESS",
+    "password": "PASSWORD"
 }
 </pre>
             </td>
@@ -123,7 +123,7 @@ This is used to login. It returns a `JWT` token which is used when authenticatio
                 <p> </p>
 <pre>
 {
-    "token": "GENERATED_TOKEN"
+    "token": "GENERATED TOKEN"
 }
 </pre>
             </td>
@@ -133,7 +133,7 @@ This is used to login. It returns a `JWT` token which is used when authenticatio
             <td>
                 <strong>400</strong> Invalid Parameters
                 <br />
-                <strong>401</strong> Invalid Username or Password
+                <strong>401</strong> Invalid Credentials
                 <br />
                 <strong>429</strong> Too Many Requests
             </td>
@@ -168,9 +168,9 @@ This is to check if the user is logged in and his/her session is not expired. Th
                 <p> </p>
 <pre>
 {
-    "message": "You are logged in!",
+    "message": "Logged in!",
     "userID": "GENERATED_USER_ID",
-    "email": "THE USER'S EMAIL ADDRESS"
+    "email": "EMAIL ADDRESS"
 }
 </pre>
             </td>
@@ -180,13 +180,7 @@ This is to check if the user is logged in and his/her session is not expired. Th
             <td>
                 <strong>400</strong> Invalid Parameters
                 <br />
-                <strong>401</strong> Invalid Token
-                <br />
-                <strong>403</strong> Invalid / Expired Session
-                <br />
-                <strong>404</strong> Email Not Found
-                <br />
-                <strong>429</strong> Too Many Requests
+                <strong>401</strong> Invalid Credentials
             </td>
         </tr>
     </tbody>
@@ -215,7 +209,7 @@ This is used to change user password. The user needs to login first to make this
 <pre>
 {
     "password": "CURRENT PASSWORD",
-    "newPassword": "A NEW VALID PASSWORD"
+    "newPassword": "NEW PASSWORD"
 }
 </pre>
             </td>
@@ -231,9 +225,7 @@ This is used to change user password. The user needs to login first to make this
             <td>
                 <strong>400</strong> Invalid Parameters
                 <br />
-                <strong>401</strong> Invalid Token / Not Authorized
-                <br />
-                <strong>403</strong> Invalid / Expired Session
+                <strong>401</strong> Invalid Credentials
             </td>
         </tr>
     </tbody>
@@ -270,9 +262,7 @@ This is used to get a dynamic list of users' email and role. The user needs to l
             <td>
                 <strong>400</strong> Invalid Parameters
                 <br />
-                <strong>401</strong> Invalid Token / Not Authorized
-                <br />
-                <strong>403</strong> Invalid / Expired Session
+                <strong>401</strong> Invalid Credentials
             </td>
         </tr>
     </tbody>
@@ -305,7 +295,7 @@ This is used to get the current role of the user. The user needs to login first 
                 <p> </p>
 <pre>
 {
-    "email": "THE USER'S EMAIL ADDRESS",
+    "email": "EMAIL ADDRESS",
     "userID": "GENERATED_USER_ID",
     "role": "admin" | "user" | "guest"
 }
@@ -318,10 +308,6 @@ This is used to get the current role of the user. The user needs to login first 
                 <strong>400</strong> Invalid Parameters
                 <br />
                 <strong>401</strong> Invalid Token
-                <br />
-                <strong>403</strong> Invalid / Expired Session
-                <br />
-                <strong>404</strong> Email Not Found
             </td>
         </tr>
     </tbody>
@@ -349,7 +335,7 @@ This is used to change the current role of a user. The user needs to login first
                 <p> </p>
 <pre>
 {
-    "email": "A VALID AND REGISTERED EMAIL ADDRESS",
+    "email": "EMAIL ADDRESS",
     "role": "admin" | "user" | "guest"
 }
 </pre>
@@ -366,17 +352,16 @@ This is used to change the current role of a user. The user needs to login first
             <td>
                 <strong>400</strong> Invalid Parameters
                 <br />
-                <strong>401</strong> Invalid Token / Not Authorized
+                <strong>401</strong> Invalid Credentials
                 <br />
-                <strong>403</strong> Invalid / Expired Session
+                <strong>403</strong> Unauthorized
                 <br />
                 <strong>404</strong> Email Not Found
-                <br />
-                <strong>406</strong> Not Acceptable
             </td>
         </tr>
     </tbody>
 </table>
+<br />
 
 ## Logout
 This is used to logout, which makes the user's token invalid after request success. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`.
@@ -408,9 +393,7 @@ This is used to logout, which makes the user's token invalid after request succe
             <td>
                 <strong>400</strong> Invalid Parameters
                 <br />
-                <strong>401</strong> Invalid Token / Not Authorized
-                <br />
-                <strong>403</strong> Invalid / Expired Session
+                <strong>401</strong> Invalid Credentials
             </td>
         </tr>
     </tbody>
@@ -438,7 +421,7 @@ This is used to delete a user completely from the service, which makes the user'
                 <p> </p>
 <pre>
 {
-    "password": "USER's PASSWORD",
+    "password": "PASSWORD",
 }
 </pre>
             </td>
@@ -454,11 +437,9 @@ This is used to delete a user completely from the service, which makes the user'
             <td>
                 <strong>400</strong> Invalid Parameters
                 <br />
-                <strong>401</strong> Invalid Token / Not Authorized
+                <strong>401</strong> Invalid Credentials
                 <br />
-                <strong>403</strong> Invalid / Expired Session
-                <br />
-                <strong>405</strong> Method Not Allowed on Primary Admin
+                <strong>403</strong> Unauthorized
             </td>
         </tr>
     </tbody>
