@@ -1,7 +1,6 @@
-== Heartbeat ==
-This is used to check if the service is up.
+## Heartbeat
 
-++++
+This is used to check if the service is up.
 
 <table>
     <tbody>
@@ -31,15 +30,10 @@ This is used to check if the service is up.
         </tr>
     </tbody>
 </table>
+<br />
 
-++++
-
-{empty} +
-
-== Register User ==
+## Register User
 This is used to register a new user.
-
-++++
 
 <table>
     <tbody>
@@ -82,7 +76,6 @@ This is used to register a new user.
 }
 </pre>
             </td>
- 
         </tr>
         <tr>
             <th>Response ERROR</th>
@@ -94,15 +87,10 @@ This is used to register a new user.
         </tr>
     </tbody>
 </table>
+<br />
 
-++++
-
-{empty} +
-
-== Login ==
+## Login
 This is used to login. It returns a `JWT` token which is used when authentication is required.
-
-++++
 
 <table>
     <tbody>
@@ -152,15 +140,10 @@ This is used to login. It returns a `JWT` token which is used when authenticatio
         </tr>
     </tbody>
 </table>
+<br />
 
-++++
-
-{empty} +
-
-== Validate Token ==
+## Validate Token
 This is to check if the user is logged in and his/her session is not expired. The token that needs to be validated is sent in Authorization header as `Bearer Token`.
-
-++++
 
 <table>
     <tbody>
@@ -208,15 +191,10 @@ This is to check if the user is logged in and his/her session is not expired. Th
         </tr>
     </tbody>
 </table>
+<br />
 
-++++
-
-{empty} +
-
-== Change Password ==
+## Change Password
 This is used to change user password. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`.
-
-++++
 
 <table>
     <tbody>
@@ -260,15 +238,10 @@ This is used to change user password. The user needs to login first to make this
         </tr>
     </tbody>
 </table>
+<br />
 
-++++
-
-{empty} +
-
-== List Users ==
+## List Users
 This is used to get a dynamic list of users' email and role. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`.
-
-++++
 
 <table>
     <tbody>
@@ -304,15 +277,10 @@ This is used to get a dynamic list of users' email and role. The user needs to l
         </tr>
     </tbody>
 </table>
+<br />
 
-++++
-
-{empty} +
-
-== Get Role ==
+## Get Role
 This is used to get the current role of the user. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`. All roles can do this.
-
-++++
 
 <table>
     <tbody>
@@ -358,15 +326,10 @@ This is used to get the current role of the user. The user needs to login first 
         </tr>
     </tbody>
 </table>
+<br />
 
-++++
-
-{empty} +
-
-== Change Role ==
+## Change Role
 This is used to change the current role of a user. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`. Only `admin` role users can do this.
-
-++++
 
 <table>
     <tbody>
@@ -415,14 +378,8 @@ This is used to change the current role of a user. The user needs to login first
     </tbody>
 </table>
 
-++++
-
-{empty} +
-
-== Logout ==
+## Logout
 This is used to logout, which makes the user's token invalid after request success. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`.
-
-++++
 
 <table>
     <tbody>
@@ -458,15 +415,10 @@ This is used to logout, which makes the user's token invalid after request succe
         </tr>
     </tbody>
 </table>
+<br />
 
-++++
-
-{empty} +
-
-== Delete User ==
+## Delete User
 This is used to delete a user completely from the service, which makes the user's credentials invalid after request success. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`.
-
-++++
 
 <table>
     <tbody>
@@ -511,5 +463,3 @@ This is used to delete a user completely from the service, which makes the user'
         </tr>
     </tbody>
 </table>
-
-++++
