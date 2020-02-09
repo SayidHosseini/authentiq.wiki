@@ -66,13 +66,13 @@ This is used to register a new user.
                 <p> </p>
 <pre>
 {
-    "message": "Successfully Registered!",
     "user": {
-        "userID": "GENERATED_USER_ID",
+        "id": "GENERATED_USER_ID",
         "email": "EMAIL ADDRESS",
         "role": "user"
     },
-    "token": "GENERATED TOKEN"
+    "token": "GENERATED TOKEN",
+    "message": "Successfully Registered!"
 }
 </pre>
             </td>
@@ -168,9 +168,7 @@ This is to check if the user is logged in and his/her session is not expired. Th
                 <p> </p>
 <pre>
 {
-    "message": "Logged in!",
-    "userID": "GENERATED_USER_ID",
-    "email": "EMAIL ADDRESS"
+    "message": "Logged in!"
 }
 </pre>
             </td>
@@ -295,8 +293,8 @@ This is used to get the current role of the user. The user needs to login first 
                 <p> </p>
 <pre>
 {
+    "id": "GENERATED_USER_ID",
     "email": "EMAIL ADDRESS",
-    "userID": "GENERATED_USER_ID",
     "role": "admin" | "user" | "guest"
 }
 </pre>
