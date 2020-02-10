@@ -63,18 +63,6 @@ This is used to register a new user.
             <th>Response OK</th>
             <td>
                 <strong>201</strong> Created
-                <p> </p>
-<pre>
-{
-    "user": {
-        "id": "GENERATED_USER_ID",
-        "email": "EMAIL ADDRESS",
-        "role": "user"
-    },
-    "token": "GENERATED TOKEN",
-    "message": "Successfully Registered!"
-}
-</pre>
             </td>
         </tr>
         <tr>
@@ -165,12 +153,6 @@ This is to check if the user is logged in and his/her session is not expired. Th
             <th>Response OK</th>
             <td>
                 <strong>200</strong> OK
-                <p> </p>
-<pre>
-{
-    "message": "Logged in!"
-}
-</pre>
             </td>
         </tr>
         <tr>
@@ -231,7 +213,7 @@ This is used to change user password. The user needs to login first to make this
 <br />
 
 ## List Users
-This is used to get a dynamic list of users' email and role. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`.
+This is used to get a dynamic list of users' id, email and role. The user needs to login first to make this request. The acquired token must be provided in Authorization header as `Bearer Token`. Only `admin` role users can do this.
 
 <table>
     <tbody>
@@ -261,6 +243,8 @@ This is used to get a dynamic list of users' email and role. The user needs to l
                 <strong>400</strong> Invalid Parameters
                 <br />
                 <strong>401</strong> Invalid Credentials
+                <br />
+                <strong>403</strong> Unauthorized
             </td>
         </tr>
     </tbody>
